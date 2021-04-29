@@ -97,8 +97,8 @@ By default, all recommended settings and resources recommendations are enabled a
   - VPN Gateway
   - Azure Private DNS Zones for Private Link
 
-- (Optionally) An Azure subscription dedicated for **Identity** in case your organization requires to have Active Directory Domain Controllers in a dedicated subscription.
-- (Optionally) Integrate your Azure environment with GitHub (Azure DevOps will come later), where you provide the PA Token to create a new repository and automatically discover and merge your deployment into Git.
+- (Optionally) An Azure subscription dedicated for **Identity** in case your organization requires to have Active Directory Domain Controllers to provide authorization and authentication for workloads deployed into the landing zones.
+- (Optionally) Integrate your Azure environment with GitHub, where you provide the PA Token to create a new repository and automatically discover and merge your deployment into Git.
 
 - Landing Zone Management Group for **Corp** connected applications that require connectivity to on-premises, to other landing zones or to the internet via shared services provided in the hub virtual network.
   - This is where you will create your subscriptions that will host your corp-connected workloads.
@@ -113,13 +113,12 @@ By default, all recommended settings and resources recommendations are enabled a
   - Enforce VM monitoring (Windows & Linux)
   - Enforce VMSS monitoring (Windows & Linux)
   - Enforce Azure Arc VM monitoring (Windows & Linux)
-
+  - Enforce DDoS on Virtual Networks
   - Enforce VM backup (Windows & Linux)
   - Enforce secure access (HTTPS) to storage accounts
   - Enforce auditing for Azure SQL
   - Enforce encryption for Azure SQL
   - Prevent IP forwarding
-
   - Prevent inbound RDP from internet
-  - Ensure subnets are associated with NSG
-  - Ensure subnets are associated with UDR
+  - Ensure subnets are associated with Network Security Groups
+  - Ensure subnets are associated with User-Defined routes

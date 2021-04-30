@@ -70,7 +70,7 @@ New-AzRoleAssignment -Scope '/' -RoleDefinitionName 'Owner' -ObjectId $user.Id
 
 In the *Deploying Enterprise-Scale Architecture in your own environment* [article](https://github.com/Azure/Enterprise-Scale#deploying-enterprise-scale-architecture-in-your-own-environment), when you click on *Deploy to Azure* for the selected Enterprise-Scale reference implementation, it will load the deployment experience in the Azure portal into your default Azure tenant. In case you have access to multiple tenants, ensure you are selecting the right one.
 
-Please note that the screenshots below are for the WingTip reference implementation, but a similar experience would be for the Contoso or AdventureWorks reference implementations, except that those two implementations include additional details for deploying and configuring network resources.
+Please note that the steps below are for the AdventureWorks reference implementation, but a similar experience would be for the WingTip or Contoso reference implementations, with a slightly different experience for the network resources configuration.
 
 ### Basics
 
@@ -80,13 +80,19 @@ On the first page, select the *Region*. This region will primarily be used to pl
 
 ### Enterprise-Scale company prefix
 
-Provide a prefix that will be used to create the management group hierarchy, and platform resources.
+Provide a prefix that will be used to create the management group hierarchy and platform resources.
+
 ![ESLZ-Company-Prefix](./media/ESLZ-Company-Prefix.JPG)
 
 ### Platform management, security, and governance
 
-On *Platform management, security, and governance* blade, you will configure the core components to enable platform monitoring and security. The options you enable will also be enforced using Azure Policy to ensure resources, landing zones, and more are continuously compliant as your deployments scales and grows. To enable this, you must provide a dedicated (empty) subscription that will be used to host the requisite infrastructure.
+On the *Platform management, security, and governance* blade, you will configure the core components to enable platform monitoring and security. The options you enable will also be enforced using Azure Policy to ensure resources, landing zones, and more are continuously compliant as your deployments scales and grows. To enable this, you must provide a dedicated (empty) subscription that will be used to host the requisite infrastructure.
+
 ![Graphical user interface, text, application  Description automatically generated](./media/clip_image014.jpg)
+
+Please note that if you enable the "Deploy Azure Security Center and enable security monitoring for your platform and resources" option, you will need to provide an email address to get email notifications from Azure Security Center.
+
+![Azure Security Center Email Contact](./media/clip_image014asc.jpg)
 
 ### Platform DevOps and Automation
 
@@ -110,7 +116,7 @@ You can choose to bootstrap your CI/CD pipeline (GitHub with GitHub actions). Pr
 
 ![Graphical user interface, text, application  Description automatically generated](./media/clip_image020.jpg)
 
-1.2.2    If creating a new Service Principal, press “Change selection” and the portal will open a new blade for app registration
+1.2.2    If creating a new Service Principal, select "Create New" and click on “Change selection” and the portal will open a new blade for app registration
 
 ![img](./media/clip_image022.png)
 
@@ -129,7 +135,7 @@ The default API Permissions for this App are “User.Read”, as depicted below:
 
 ![img](./media/clip_image032.jpg)
 
- After copying the secret, go to “Custom Deployment” (in the upper left) to return to the deployment.
+ After copying the secret, go to “Enterprise-Scale Landing Zones” (in the upper left) to return to the deployment.
 
  ![img](./media/clip_image034.png)
 
@@ -139,8 +145,31 @@ The default API Permissions for this App are “User.Read”, as depicted below:
 
 
 ### Landing zone configuration
+On the *Connectivity (Hub & Spoke)* blade, you will configure the core networking platform resources, such as hub virtual network, gateways (VPN and/or ExpressRoute), Azure Firewall and DDoS Protection Standard. To deploy and configure these network resources, you must select yes to "Deploy virtual hub network", provide the address space to be assigned to the hub virtual network, select an Azure region where the hub virtual network will be created and provide a dedicated (empty) subscription that will be used to host the requisite infrastructure.
 
-You can optionally bring in N number of subscriptions that will be bootstrapped as landing zones, governed by Azure Policy. Select which policy you want to assign broadly to all of your landing zones.![Graphical user interface, application  Description automatically generated](./media/clip_image037.jpg)
+ ![img](./media/clip_image036a.png)
+
+Depending on your requirements, you may choose to deploy additional network infrastructure for your Enterprise-Scale landing zones platform. The optional resources include:
+
+* DDoS Protection Standard
+* VPN and ExpressRoute Gateways
+  * If you choose to deploy either or both of these gateways, you will have the option to select the subnet to be dedicated for these resources, if you decide to deploy them as regional or zone-redundant gateways, as well as choose the right SKU based on your requirements
+* Azure Firewall
+  * If you choose to deploy Azure Firewall, you will have the option to select the subnet, select to deploy the Firewall as regional or zone redundant as well as indicate if you want to enable DNS Proxy in Azure Firewall
+
+ ![img](./media/clip_image036b.png)
+
+
+### Identity
+On the *Identity* blade you can specify if you want to enable one subscription as your Identity subscription where you can deploy Active Directoy Domain Controllers for your environment. If you decide to enable this feature, you to need provide an empty subscription for this.
+
+ ![img](./media/clip_image036c.png)
+
+### Landing zone configuration
+
+You can optionally bring in N number of subscriptions that will be bootstrapped as landing zones, governed by Azure Policy. You indicate which subscriptions will be bootstrapped as landing zones with a virtual network deployed and connected to the hub virtual network for corp connectivity. You can also indicate which subscriptions you would like to be bootstrapped as landing zones but without corp connectivity. Finally, you can select which policy you want to assign broadly to all of your landing zones.
+
+![Graphical user interface, application  Description automatically generated](./media/clip_image037.jpg)
 
 ### Review + create.
 

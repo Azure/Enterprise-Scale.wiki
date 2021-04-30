@@ -144,7 +144,7 @@ The default API Permissions for this App are “User.Read”, as depicted below:
  ![Graphical user interface, application  Description automatically generated](./media/clip_image035.png)
 
 
-### Landing zone configuration
+### Connectivity (Hub & Spoke)
 On the *Connectivity (Hub & Spoke)* blade, you will configure the core networking platform resources, such as hub virtual network, gateways (VPN and/or ExpressRoute), Azure Firewall and DDoS Protection Standard. To deploy and configure these network resources, you must select yes to "Deploy virtual hub network", provide the address space to be assigned to the hub virtual network, select an Azure region where the hub virtual network will be created and provide a dedicated (empty) subscription that will be used to host the requisite infrastructure.
 
  ![img](./media/clip_image036a.png)

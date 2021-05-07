@@ -13,7 +13,9 @@ Enterprise-Scale can be deployed both from the Azure portal directly, or from Gi
 
 ## Pre-requisites
 
-Since Enterprise-Scale can bootstrap an entire Azure tenant without any infrastructure dependencies, the user must first have Owner permission on the tenant *root* before deploying.
+Enterprise-Scale can bootstrap an entire Azure tenant without any infrastructure dependencies, and the user must first have Owner permission on the tenant *root* before deploying.
+
+*Note: Once you have completed the deployment, you can remove the Owner permission from the tenant root, as it will no longer be needed for any subsequent operations.*
 
 This requires the following:
 

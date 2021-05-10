@@ -1,4 +1,4 @@
-## In this Section
+## In this Section 
 
 - [Enterprise-Scale design principles](#enterprise-scale-design-principles)
 - [Separating platform and landing zones](#separating-platform-and-landing-zones)

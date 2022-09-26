@@ -33,7 +33,7 @@ Alternatively you can start your Azure landing zone portal accelerator deploymen
 
 ![Graphical user interface, text, application  Description automatically generated](./media/clip_image004.jpg)
 
-## 3. Deployment settings
+## 3. Deployment location
 
 On the first page, select the *cloud environment*. This should default to the correct Azure Cloud, *only* change this if you believe the value to be incorrect. Next, select the Region. This region will primarily be used to place the deployment resources in an Azure region, but also used as the initial region for some of the resources that are deployed, such as Azure Log Analytics and Azure automation. Now proceed to *Azure core setup*.
 

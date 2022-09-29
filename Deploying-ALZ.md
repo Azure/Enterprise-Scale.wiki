@@ -360,7 +360,7 @@ Once the policy compliance scan has completed, you will get a compliance result 
 
 In this exercise, we will modify the existing policy assignment to ensure the policy effect will be enforced.
 
-1.   Navigate the locationAssignment.json file you placed into the <prefix>-online folder, representing the online landing zone.
+1.   Navigate to the locationAssignment.json file you placed into the <prefix>-online folder, representing the online landing zone.
 
 2.   Click on ‘Edit this file’ ![img](./media/clip_image063.png)
 

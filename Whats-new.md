@@ -54,6 +54,7 @@ Here's what's changed in Enterprise Scale/Azure Landing Zones:
     - [How to deploy without hybrid connectivity](./Deploying-ALZ-Foundation)
     - [Deployment with hub and spoke network topology](./Deploying-ALZ-HubAndSpoke)
     - [Deployment with Azure VWAN network topology](./Deploying-ALZ-VWAN)
+- [Private link and DNS Integration at Scale - Matching on groupId & privateLinkServiceId](https://learn.microsoft.com/en-us/azure/cloud-adoption-framework/ready/azure-best-practices/private-link-and-dns-integration-at-scale#second-deployifnotexists-policy---matching-on-groupid--privatelinkserviceid)
 
 #### Tooling
 

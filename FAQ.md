@@ -49,9 +49,9 @@ To establish the management group hierarchy and create subscriptions and place t
 
 For more information about tenant-level deployments in Azure, see [Deploy resources to tenant](https://docs.microsoft.com/azure/azure-resource-manager/templates/deploy-to-tenant).
 
-## The enterprise-scale (also known as the Azure landing zone accelerator) portal-based deployment doesn't display all subscriptions in the drop-down lists?
+## The Azure landing zone portal accelerator (also known as enterprise-scale landing zone) deployment doesn't display all subscriptions in the drop-down lists?
 
-When you deploy enterprise-scale via the portal-based deployment (also known as the Azure landing zone accelerator), the portal lists subscriptions to be selected for deployment from the platform subscriptions (management, connectivity, identity) and the landing zones (corp and online). When there are more than 50 subscriptions, the API can't display all of them in the drop-down lists.
+When you deploy Azure landing zone portal Accelerator (also known as enterprise-scale landing zone), there are subscriptions fields for users to select the platform subscriptions (management, connectivity, identity) and the application landing zones subscriptions (corp and online). When there are more than 50 subscriptions, the API can't display all of the subscriptions in the drop-down lists. We have implemented a fix for this issue [Use resource graph for Subscription lookup](https://github.com/Azure/Enterprise-Scale/pull/1068). If you still do not see your subscription in the drop-down please raise an Issue and follow the steps below.
 
 Follow these steps as a workaround:
 

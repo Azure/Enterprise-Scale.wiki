@@ -158,7 +158,7 @@ Depending on your requirements, you may choose to deploy additional network infr
 * DDoS Protection Standard
 * Azure Private DNS Zones for Azure PaaS services
 * VPN and ExpressRoute Gateways
-  * If you choose to deploy either or both of these gateways, you will have the option to select the subnet to be dedicated for these resources, and if you wish to deploy them as regional or zone-redundant gateways, as well as choose the right SKU based on your requirements
+  * If you choose to deploy either or both of these gateways, you will have the option to select the subnet to be dedicated for these resources, if you decide to deploy them as regional or zone-redundant gateways, as well as choose the right SKU based on your requirements
 * Azure Firewall
   * If you choose to deploy Azure Firewall, you will have the option to select the subnet, select to deploy the Firewall as regional or zone redundant as well as indicate if you want to enable DNS Proxy in Azure Firewall
 
@@ -360,7 +360,7 @@ Once the policy compliance scan has completed, you will get a compliance result 
 
 In this exercise, we will modify the existing policy assignment to ensure the policy effect will be enforced.
 
-1.   Navigate to the locationAssignment.json file you placed into the <prefix>-online folder, representing the online landing zone.
+1.   Navigate the locationAssignment.json file you placed into the <prefix>-online folder, representing the online landing zone.
 
 2.   Click on ‘Edit this file’ ![img](./media/clip_image063.png)
 

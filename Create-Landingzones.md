@@ -49,7 +49,7 @@ $token = Get-AzAccessToken
 ```
 
 **List all the billing accounts and enrollment accounts**
-As a next step, list and identify the "billing accounts" and *enrollment accounts* the user has access to. These two pieces of information are required to request the roles available and to assign the permissions to the Service Principal.
+As a next step, list and identify the "billing account" and *enrollment account* the user has access to. These two information are required to request the roles available and to assign the permissions to the Service Principal.
 
 The following scripts lists the *billing account* and "enrollment account" and assigns it to a variables which will be used later in this guide.
 

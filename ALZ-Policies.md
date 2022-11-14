@@ -28,7 +28,7 @@ On either the [Policy](https://www.azadvertizer.net/azpolicyadvertizer_all.html#
 
 AzAdvertizer also updates once per day!
 
-![AzAdvertizer ALZ Integration Slide](https://github.com/Azure/Enterprise-Scale/wiki/media/alzPolicyAzAdvertizer.png)
+![AzAdvertizer ALZ Integration Slide](media/alzPolicyAzAdvertizer.png)
 
 ## What policy definitions are assigned within the Azure landing zones (Custom & Built-in)?
 
